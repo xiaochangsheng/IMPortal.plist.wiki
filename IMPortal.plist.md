@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>items</key>
+    <array>
+    	<dict>
+			<key>assets</key>
+			<array>
+				<dict>
+					<key>kind</key>
+					<string>software-package</string>
+					<key>url</key>
+					<string>http://222.171.23.162:7011/IMPortalServerP2/ftp/version/upgrade/IMPortal1012.ipa</string>
+				</dict>
+			</array>
+			<key>metadata</key>
+			<dict>
+				<key>bundle-identifier</key>
+				<string>com.hy.imp.IMPortal</string>
+				<key>bundle-version</key>
+				<string>1001</string>
+				<key>kind</key>
+				<string>software</string>
+				<key>subtitle</key>
+				<string>安装下载</string>
+				<key>title</key>
+				<string>即时通讯</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>
